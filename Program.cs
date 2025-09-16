@@ -29,6 +29,7 @@
             int y = 3;
             int expressionResult = CalculateExpression(x, b, y);
             Console.WriteLine($"( {x} + {b} * 10 ) / {y} = {expressionResult}");
+            
         }
 
         static void WriteFixedText()
@@ -47,30 +48,83 @@
             return savedText;
         }
 
-        static int Add(int a, int b)
-        {
-            return a + b;
-        }
+        /// <summary>
+        /// Adds two integers.
+        /// </summary>
+        /// <returns>Sum of a and b</returns>
+        static int Add(int a, int b) { return a + b; }
 
-        static int Subtract(int a, int b)
-        {
-            return a - b;
-        }
+        /// <summary>
+        /// Adds two floats.
+        /// </summary>
+        /// <returns>Sum of a and b</returns>
+        static float Add(float a, float b) { return a + b; }
 
-        static int Multiply(int a, int b)
-        {
-            return a * b;
-        }
+        /// <summary>
+        /// Adds two doubles.
+        /// </summary>
+        /// <returns>Sum of a and b</returns>
+        static double Add(double a, double b) { return a + b; }
 
-        static int Divide(int a, int b)
-        {
-            return a / b;
-        }
+        /// <summary>
+        /// Subtracts one integer from another.
+        /// </summary>
+        /// <returns>Difference of a and b</returns>
+        static int Subtract(int a, int b) { return a - b; }
 
+        /// <summary>
+        /// Subtracts one float from another.
+        /// </summary>
+        /// <returns>Difference of a and b</returns>
+        static float Subtract(float a, float b) { return a - b; }
+
+        /// <summary>
+        /// Subtracts one double from another.
+        /// </summary>
+        /// <returns>Difference of a and b</returns>
+        static double Subtract(double a, double b) { return a - b; }
+
+        /// <summary>
+        /// Multiplies two integers.
+        /// </summary>
+        /// <returns>Product of a and b</returns>
+        static int Multiply(int a, int b) { return a * b; }
+
+        /// <summary>
+        /// Multiplies two floats.
+        /// </summary>
+        /// <returns>Product of a and b</returns>
+        static float Multiply(float a, float b) { return a * b; }
+
+        /// <summary>
+        /// Multiplies two doubles.
+        /// </summary>
+        /// <returns>Product of a and b</returns>
+        static double Multiply(double a, double b) { return a * b; }
+
+        /// <summary>
+        /// Divides one integer by another (integer division).
+        /// </summary>
+        /// <returns>Quotient of a divided by b</returns>
+        static int Divide(int a, int b) { return a / b; }
+
+        /// <summary>
+        /// Divides one float by another.
+        /// </summary>
+        /// <returns>Quotient of a divided by b</returns>
+        static float Divide(float a, float b) { return a / b; }
+
+        /// <summary>
+        /// Divides one double by another.
+        /// </summary>
+        /// <returns>Quotient of a divided by b</returns>
+        static double Divide(double a, double b) { return a / b; }
         static int CalculateExpression(int X, int B, int Y)
         {
             return (X + B * 10) / Y;
         }
+
+       
     }
 }
 
